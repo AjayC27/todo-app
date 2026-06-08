@@ -1,0 +1,62 @@
+:root {
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --surface2: #1a1a1a;
+  --border: #222222;
+  --border2: #2e2e2e;
+  --text: #f0ede8;
+  --text-muted: #666666;
+  --text-sub: #999999;
+  --accent: #e8d5a3;
+  --accent-dim: rgba(232, 213, 163, 0.12);
+  --accent-glow: rgba(232, 213, 163, 0.06);
+  --high: #f87171;
+  --high-dim: rgba(248, 113, 113, 0.12);
+  --med: #fbbf24;
+  --med-dim: rgba(251, 191, 36, 0.12);
+  --low: #6ee7b7;
+  --low-dim: rgba(110, 231, 183, 0.12);
+  --done: #555555;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 2px;
+}
